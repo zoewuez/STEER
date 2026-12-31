@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "steer-sampling"
+version = "1.0.0"
+description = "Diverse low-temperature diffusion sampling through replica exchange"
+requires-python = ">=3.9"
+dependencies = ["torch>=1.12", "numpy"]
+
+[project.optional-dependencies]
+toy = ["scipy", "pot", "matplotlib"]
+images = ["diffusers>=0.35", "transformers", "accelerate", "clean-fid", "pandas", "pillow"]
+
+[tool.setuptools.packages.find]
+include = ["steer*"]
